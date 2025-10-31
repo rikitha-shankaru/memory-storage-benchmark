@@ -1,0 +1,35 @@
+Benchmark Summary 
+Generated on: Tue Oct 28 03:07:31 UTC 2025
+================================================
+
+Best configurations by metric:
+
+Top 5 by Hash Throughput (MH/s):
+K: 26, Memory: 512MB, Compute: 12, I/O: 1, Hash: 8.63 MH/s, I/O: 164.57 MB/s, Time: 7.778000s
+K: 26, Memory: 256MB, Compute: 12, I/O: 1, Hash: 8.63 MH/s, I/O: 164.57 MB/s, Time: 7.778000s
+K: 26, Memory: 512MB, Compute: 8, I/O: 1, Hash: 8.41 MH/s, I/O: 160.32 MB/s, Time: 7.984000s
+K: 26, Memory: 512MB, Compute: 24, I/O: 1, Hash: 8.13 MH/s, I/O: 155.13 MB/s, Time: 8.251000s
+K: 26, Memory: 1024MB, Compute: 8, I/O: 1, Hash: 8.08 MH/s, I/O: 154.03 MB/s, Time: 8.310000s
+
+Top 5 by I/O Throughput (MB/s):
+K: 26, Memory: 512MB, Compute: 12, I/O: 1, Hash: 8.63 MH/s, I/O: 164.57 MB/s, Time: 7.778000s
+K: 26, Memory: 256MB, Compute: 12, I/O: 1, Hash: 8.63 MH/s, I/O: 164.57 MB/s, Time: 7.778000s
+K: 26, Memory: 512MB, Compute: 8, I/O: 1, Hash: 8.41 MH/s, I/O: 160.32 MB/s, Time: 7.984000s
+K: 26, Memory: 512MB, Compute: 24, I/O: 1, Hash: 8.13 MH/s, I/O: 155.13 MB/s, Time: 8.251000s
+K: 26, Memory: 1024MB, Compute: 8, I/O: 1, Hash: 8.08 MH/s, I/O: 154.03 MB/s, Time: 8.310000s
+
+Top 5 by Total Time (fastest):
+K: 26, Memory: 256MB, Compute: 12, I/O: 1, Hash: 8.63 MH/s, I/O: 164.57 MB/s, Time: 7.778000s
+K: 26, Memory: 512MB, Compute: 12, I/O: 1, Hash: 8.63 MH/s, I/O: 164.57 MB/s, Time: 7.778000s
+K: 26, Memory: 512MB, Compute: 8, I/O: 1, Hash: 8.41 MH/s, I/O: 160.32 MB/s, Time: 7.984000s
+K: 26, Memory: 512MB, Compute: 24, I/O: 1, Hash: 8.13 MH/s, I/O: 155.13 MB/s, Time: 8.251000s
+K: 26, Memory: 1024MB, Compute: 8, I/O: 1, Hash: 8.08 MH/s, I/O: 154.03 MB/s, Time: 8.310000s
+
+K=32 (LARGE Workload) Results:
+K: 32, Memory: 16384MB, Compute: 24, I/O: 1, Hash: 5.65 MH/s, I/O: 107.72 MB/s, Time: 760.477000s (BEST)
+K: 32, Memory: 65536MB, Compute: 24, I/O: 1, Hash: 5.46 MH/s, I/O: 104.14 MB/s, Time: 786.601000s
+K: 32, Memory: 8192MB, Compute: 24, I/O: 1, Hash: 5.44 MH/s, I/O: 103.74 MB/s, Time: 789.669000s
+K: 32, Memory: 32768MB, Compute: 24, I/O: 1, Hash: 5.41 MH/s, I/O: 103.18 MB/s, Time: 793.919000s
+K: 32, Memory: 4096MB, Compute: 24, I/O: 1, Hash: 4.66 MH/s, I/O: 88.86 MB/s, Time: 921.940000s
+K: 32, Memory: 2048MB, Compute: 24, I/O: 1, Hash: 3.83 MH/s, I/O: 72.99 MB/s, Time: 1122.381000s
+K: 32, Memory: 1024MB, Compute: 24, I/O: 1, Hash: 2.89 MH/s, I/O: 55.11 MB/s, Time: 1486.398000s (WORST)

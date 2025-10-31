@@ -1,0 +1,27 @@
+Performance Analysis Report
+==================================================
+
+BEST CONFIGURATION:
+K: 26.0, Memory: 256.0MB, Compute: 12.0, I/O: 1.0
+Hash Throughput: 8.63 MH/s
+I/O Throughput: 164.57 MB/s
+Total Time: 7.778000 seconds
+
+WORST CONFIGURATION:
+K: 32.0, Memory: 65536.0MB, Compute: 24.0, I/O: 1.0
+Hash Throughput: 0.00 MH/s
+I/O Throughput: 0.00 MB/s
+Total Time: 0.000000 seconds
+
+PERFORMANCE INSIGHTS:
+--------------------
+Small Workload (K=26) Analysis:
+  Average Hash Throughput: 6.04 MH/s
+  Best Memory Size: 512MB
+  Best Compute Threads: 12
+  Best I/O Threads: 1
+
+Large Workload (K=32) Analysis:
+  Average Hash Throughput: 3.98 MH/s
+  Best Memory Size: 16384MB
+

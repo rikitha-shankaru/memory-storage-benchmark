@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.o
+vaultx
+*.exe
+
+# Data files
+*.dat
+*.batch*
+memo.*
+test_io_output.*
+
+# Temporary files
+temp.*
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
